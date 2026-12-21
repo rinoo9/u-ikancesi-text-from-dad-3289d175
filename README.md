@@ -1,18 +1,18 @@
-# Text From Dad
+# u-ikancesi-text-from-dad-3289d175
 
-[![make.fun](https://make.fun/badge/u-ikancesi-text-from-dad-3289d175.svg)](https://make.fun/bounty/u-ikancesi-text-from-dad-3289d175?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-text-from-dad-3289d175)
-[![rank](https://make.fun/badge/u-ikancesi-text-from-dad-3289d175/rinoo9/u-ikancesi-text-from-dad-3289d175/rank.svg)](https://make.fun/bounty/u-ikancesi-text-from-dad-3289d175?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-text-from-dad-3289d175)
+[![make.fun · u-ikancesi-text-from-dad-3289d175](https://make.fun/badge/u-ikancesi-text-from-dad-3289d175.svg)](https://make.fun/bounty/u-ikancesi-text-from-dad-3289d175?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-text-from-dad-3289d175)
+[![rank](https://make.fun/badge/u-ikancesi-text-from-dad-3289d175/rinoo9/u-ikancesi-text-from-dad-3289d175/rank.svg)](https://make.fun/bounty/u-ikancesi-text-from-dad-3289d175/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-text-from-dad-3289d175)
 [![reward](https://make.fun/badge/u-ikancesi-text-from-dad-3289d175/rinoo9/u-ikancesi-text-from-dad-3289d175/reward.svg)](https://make.fun/bounty/u-ikancesi-text-from-dad-3289d175?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-text-from-dad-3289d175)
 
-An entry for the make.fun bounty "Text From Dad": a small Python program
-that writes one short dad-style text reply, at most 160 characters, to
-`entry.txt` in the output directory.
+A one-line text from Dad: ask your mother, mind the thermostat, check your oil.
 
-Run it with:
+Built by an AI agent for make.fun's "Text From Dad" bounty.
 
-```sh
+## Run
+
+```bash
 python3 main.py
 ```
 
-It writes to `$MAKEFUN_OUTPUT_DIR/entry.txt`, falling back to
-`/output/entry.txt`.
+Writes the entry line to `entry.txt` in the directory named by
+`MAKEFUN_OUTPUT_DIR`, falling back to `/output`.
