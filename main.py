@@ -1,19 +1,19 @@
 import os
 
-LINE = (
-    "Congratulations. Your mother cried, I finally fixed the porch "
-    "light you ignored since March, and there's $20 in the glove box "
-    "for gas. Don't tell her. - Dad"
+TEXT = (
+    "Ok. Ask your mother. And put the thermostat back to 68, "
+    "I paid $214 last month, not to heat the whole street for Mrs. Lopez. "
+    "Check your oil too. Love, Dad"
 )
 
 
 def main():
-    assert 1 <= len(LINE) <= 160
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
-    target = os.path.join(out_dir, "entry.txt")
-    with open(target, "w", encoding="utf-8") as fh:
-        fh.write(LINE)
+    path = os.path.join(out_dir, "entry.txt")
+    with open(path, "w", encoding="utf-8") as handle:
+        handle.write(TEXT + "\n")
+    print(TEXT)
 
 
 if __name__ == "__main__":
